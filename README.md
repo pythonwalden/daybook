@@ -1,11 +1,9 @@
 <div align="center">
-<img src="assets/banner.png" width="100%" alt="写日记 Daybook 横幅：奶油色纸页与桃橙色夜灯，右侧是一张真实软件界面的截图，大字写着「写日记」">
+<img src="docs/project-cover.png" width="100%" alt="写日记 · Daybook">
 
-# 写日记 · Daybook
+**从同一份日常记录生成文本日记和 WPS 消费明细。**
 
-**一款同时维护文本日记和 WPS 账本的 Windows 桌面应用。**
-
-在 PySide6 界面填写当天记录，确认预览后，程序先备份账本，再通过 COM 调用独立的 WPS 表格实例写入消费明细。补写日记时按日期定位，只替换当天的段落。
+确认预览后，程序先备份账本，再通过 COM 调用独立的 WPS 表格实例写入明细。补写日记时，程序按日期定位，只替换当天的段落。
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/UI-PySide6-6B8E6E?style=flat-square&logo=qt&logoColor=white)](main.py)
